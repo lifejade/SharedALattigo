@@ -1,0 +1,130 @@
+try number :  0
+FMT evaluation key generation time: 4m39.784519948s
+FMT switching time: 47.438318643s
+plain err :  1.0998793799944147e-07
+sharedA err :  5.009297700266791e-07
+
+Improved FMT evaluation key generation time: 20.944479707s
+Improved FMT switching time: 27.035902154s
+plain err :  1.040758432782946e-07
+sharedA err :  8.408140658793423e-07
+
+//////////////////////////////////////
+
+try number :  1
+FMT evaluation key generation time: 4m51.575218007s
+FMT switching time: 50.561323777s
+plain err :  1.0658521702654317e-07
+sharedA err :  5.118782095126733e-07
+
+Improved FMT evaluation key generation time: 18.337927835s
+Improved FMT switching time: 23.370590613s
+plain err :  1.279208466397399e-07
+sharedA err :  1.0740556271281528e-06
+
+//////////////////////////////////////
+
+try number :  2
+FMT evaluation key generation time: 4m48.137116659s
+FMT switching time: 1m2.036323136s
+plain err :  1.2075022397195523e-07
+sharedA err :  4.4694267642779184e-07
+
+Improved FMT evaluation key generation time: 18.367553643s
+Improved FMT switching time: 25.659710292s
+plain err :  1.3827766267375204e-07
+sharedA err :  9.449245749493716e-07
+
+//////////////////////////////////////
+
+try number :  3
+FMT evaluation key generation time: 4m55.081083466s
+FMT switching time: 43.381130294s
+plain err :  1.1260945592196856e-07
+sharedA err :  4.389687043123268e-07
+
+Improved FMT evaluation key generation time: 18.129533998s
+Improved FMT switching time: 25.779269838s
+plain err :  1.2016039647759595e-07
+sharedA err :  9.423789675574197e-07
+
+//////////////////////////////////////
+
+try number :  4
+FMT evaluation key generation time: 4m37.376143049s
+FMT switching time: 46.266156984s
+plain err :  1.1290954104097867e-07
+sharedA err :  4.76175438483794e-07
+
+Improved FMT evaluation key generation time: 18.803028388s
+Improved FMT switching time: 25.012344844s
+plain err :  1.1488284997327492e-07
+sharedA err :  9.309220067063001e-07
+
+//////////////////////////////////////
+
+try number :  5
+FMT evaluation key generation time: 4m47.246610873s
+FMT switching time: 33.581560185s
+plain err :  1.2114516629704284e-07
+sharedA err :  5.312194240174357e-07
+
+Improved FMT evaluation key generation time: 17.933255664s
+Improved FMT switching time: 22.570730876s
+plain err :  1.1487290992098772e-07
+sharedA err :  9.163914805485703e-07
+
+//////////////////////////////////////
+
+try number :  6
+FMT evaluation key generation time: 4m42.110022781s
+FMT switching time: 57.983995634s
+plain err :  1.2703467161707226e-07
+sharedA err :  4.299039317285722e-07
+
+Improved FMT evaluation key generation time: 18.536773965s
+Improved FMT switching time: 25.720847498s
+plain err :  1.0334778124787059e-07
+sharedA err :  9.222275774544977e-07
+
+//////////////////////////////////////
+
+try number :  7
+FMT evaluation key generation time: 4m16.838164165s
+FMT switching time: 37.76175017s
+plain err :  1.1228334047538578e-07
+sharedA err :  5.022323059240478e-07
+
+Improved FMT evaluation key generation time: 17.9205921s
+Improved FMT switching time: 21.977295954s
+plain err :  1.0306644354026933e-07
+sharedA err :  9.492654294465999e-07
+
+//////////////////////////////////////
+
+try number :  8
+FMT evaluation key generation time: 4m31.198518181s
+FMT switching time: 44.169494751s
+plain err :  1.3225998380903363e-07
+sharedA err :  4.896750562061467e-07
+
+Improved FMT evaluation key generation time: 17.591988646s
+Improved FMT switching time: 22.53012683s
+plain err :  1.1461830045650611e-07
+sharedA err :  9.234701070031765e-07
+
+//////////////////////////////////////
+
+try number :  9
+FMT evaluation key generation time: 4m25.780598157s
+FMT switching time: 40.383686473s
+plain err :  1.133484633049366e-07
+sharedA err :  5.188849365627958e-07
+
+Improved FMT evaluation key generation time: 18.349668208s
+Improved FMT switching time: 23.274970917s
+plain err :  1.1559425890856724e-07
+sharedA err :  9.272441266119151e-07
+
+//////////////////////////////////////
+
